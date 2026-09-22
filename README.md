@@ -1,75 +1,93 @@
-<div align="center">
-  
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Full+Stack+Engineer+%7C+WebGIS+Developer;PostGIS+%7C+Leaflet+%7C+OpenStreetMap+Specialist;Building+Real-Time+Spatial+Systems)](https://git.io/typing-svg)
+<h1 align="center">Hey, I'm Faizan 👋</h1>
 
-</div>
+<h3 align="center">Software Engineer · Backend · Data · Geospatial</h3>
 
-## 👋 About Me
+<p align="center">
+  I turn complex data into working systems.
+</p>
 
-Hi! I'm **Faizan Arshad**, a Full Stack Developer with a specialization in **WebGIS and Spatial Systems**.
+<p align="center">
+  <a href="https://www.linkedin.com/in/devfaizanarshad">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-151515?style=for-the-badge&logo=linkedin&logoColor=C3FF01" />
+  </a>
+</p>
 
-- 🌍 I build scalable location-aware applications using **PostGIS, Leaflet.js, GraphHopper**, and custom geofence logic.
-- 🧭 I solve real-time field ops and logistics problems using open-source-first architectures.
-- 🚀 I love turning geospatial data into live dashboards, alerts, and interactive route planning tools.
+---
+
+## About Me
+
+I'm a **Software Engineer** with experience building production software.
+
+My work sits mainly at the intersection of **backend engineering, data, databases, and geospatial systems** — designing APIs, building data pipelines, working with complex relational data, optimizing database workloads, and shipping complete web applications.
+
+I enjoy engineering problems where there is **real data, real scale, and something measurable to improve**.
+
+**Complex Data → Clean Architecture → Reliable Systems → Useful Products**
+
+---
+
+## Tech Stack
+
+### Backend & Data
+
+![Node.js](https://img.shields.io/badge/Node.js-151515?style=for-the-badge&logo=node.js&logoColor=C3FF01)
+![TypeScript](https://img.shields.io/badge/TypeScript-151515?style=for-the-badge&logo=typescript&logoColor=C3FF01)
+![Python](https://img.shields.io/badge/Python-151515?style=for-the-badge&logo=python&logoColor=C3FF01)
+![Flask](https://img.shields.io/badge/Flask-151515?style=for-the-badge&logo=flask&logoColor=C3FF01)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-151515?style=for-the-badge&logo=postgresql&logoColor=C3FF01)
+![MySQL](https://img.shields.io/badge/MySQL-151515?style=for-the-badge&logo=mysql&logoColor=C3FF01)
+![MongoDB](https://img.shields.io/badge/MongoDB-151515?style=for-the-badge&logo=mongodb&logoColor=C3FF01)
+![Redis](https://img.shields.io/badge/Redis-151515?style=for-the-badge&logo=redis&logoColor=C3FF01)
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-151515?style=for-the-badge&logo=react&logoColor=C3FF01)
+![Next.js](https://img.shields.io/badge/Next.js-151515?style=for-the-badge&logo=next.js&logoColor=C3FF01)
+![JavaScript](https://img.shields.io/badge/JavaScript-151515?style=for-the-badge&logo=javascript&logoColor=C3FF01)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-151515?style=for-the-badge&logo=tailwindcss&logoColor=C3FF01)
+
+### Geospatial
+
+![PostGIS](https://img.shields.io/badge/PostGIS-151515?style=for-the-badge&logo=postgresql&logoColor=C3FF01)
+![Leaflet](https://img.shields.io/badge/Leaflet-151515?style=for-the-badge&logo=leaflet&logoColor=C3FF01)
+![OpenLayers](https://img.shields.io/badge/OpenLayers-151515?style=for-the-badge&logo=openlayers&logoColor=C3FF01)
+![OpenStreetMap](https://img.shields.io/badge/OpenStreetMap-151515?style=for-the-badge&logo=openstreetmap&logoColor=C3FF01)
+
+### Cloud & Infrastructure
+
+![AWS](https://img.shields.io/badge/AWS-151515?style=for-the-badge&logo=amazonwebservices&logoColor=C3FF01)
+![Docker](https://img.shields.io/badge/Docker-151515?style=for-the-badge&logo=docker&logoColor=C3FF01)
+![NGINX](https://img.shields.io/badge/NGINX-151515?style=for-the-badge&logo=nginx&logoColor=C3FF01)
+![Git](https://img.shields.io/badge/Git-151515?style=for-the-badge&logo=git&logoColor=C3FF01)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-151515?style=for-the-badge&logo=githubactions&logoColor=C3FF01)
+
+---
+
+## What I Care About
+
+- Building **backend systems** that stay maintainable as they grow
+- Designing **data-heavy applications** around clean database structures
+- Improving **performance** where it actually matters
+- Using **geospatial technology** to solve location-aware problems
+- Turning requirements into **software people can actually use**
+
+---
 
 
-## 🛠️ Tech Stack
+## Let's Connect
 
-### **Geospatial Tools**
-![PostGIS](https://img.shields.io/badge/PostGIS-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white)
-![OpenStreetMap](https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=for-the-badge&logo=openstreetmap&logoColor=white)
-![GraphHopper](https://img.shields.io/badge/GraphHopper-000000?style=for-the-badge)
-![GeoJSON](https://img.shields.io/badge/GeoJSON-black?style=for-the-badge)
-![QGIS](https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white)
+<p align="center">
+  Always happy to connect with people building interesting things in software, data, and technology.
+</p>
 
-### **Programming & Frameworks**
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+<p align="center">
+  <a href="https://www.linkedin.com/in/devfaizanarshad">
+    <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-151515?style=for-the-badge&logo=linkedin&logoColor=C3FF01" />
+  </a>
+</p>
 
-### **Infra & Tools**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![AWS EC2](https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+---
 
-
-## 🚀 Featured WebGIS Projects
-
-### 🔹 [GeoFenceTrack](https://github.com/devfaizanarshad)
-> 🛰️ Real-time violation engine for polygon geofences
-
-- Designed live tracking engine using `ST_Contains()` + WebSockets
-- Stores violation history and geozones in PostGIS
-- Frontend built in Leaflet.js with role-based access controls
-
-### 🔹 [MapLayerSecure](https://github.com/devfaizanarshad)
-> 🔐 Secure access to spatial layers based on user roles
-
-- RBAC-enabled GeoJSON layers: Points, Lines, Polygons
-- WMS/WFS-ready design for future GeoServer compatibility
-- Clean Leaflet UI with backend-filtered visibility
-
-### 🔹 [TrafficSimGIS](https://github.com/devfaizanarshad)
-> 🛣️ Simulated traffic heatmap with GraphHopper + PostGIS
-
-- Timestamped GPS data to simulate urban traffic congestion
-- Highlights slow segments and triggers reroute insights
-- Coordinates matched with spatial index + tolerance logic
-
-## 🎓 Education & Certifications
-
-- 🎓 BS Computer Science – Pakistan
-- 📘 [SQL Mastery for Developers](#) – Self-published Udemy Course (2024)
-- 🗺️ WebGIS Bootcamp – Leaflet.js, PostGIS, React, Node.js 
-- 🌐 GeoServer + OGC Standards Workshop (2025)
-- 🚁 1st Prize – Drone Building Challenge (2023)
-
-
-## 🤝 Let’s Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devfaizanarshad/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/devfaizanarshad)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devfaizanarshad@gmail.com)
+<p align="center">
+  <b>Build systems. Understand the data. Solve the problem.</b>
+</p>
