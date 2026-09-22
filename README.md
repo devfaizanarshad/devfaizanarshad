@@ -6,14 +6,6 @@
   I turn complex data into working systems.
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/devfaizanarshad">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-151515?style=for-the-badge&logo=linkedin&logoColor=C3FF01" />
-  </a>
-</p>
-
----
-
 ## About Me
 
 I'm a **Software Engineer** with experience building production software.
