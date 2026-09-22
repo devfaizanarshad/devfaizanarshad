@@ -10,7 +10,7 @@
 
 I'm a **Software Engineer** with experience building production software.
 
-My work sits mainly at the intersection of **backend engineering, data, databases, and geospatial systems** — designing APIs, building data pipelines, working with complex relational data, optimizing database workloads, and shipping complete web applications.
+My work sits mainly at the intersection of **backend engineering, data, databases, and geospatial systems** and designing APIs, building data pipelines, working with complex relational data, optimizing database workloads, and shipping complete web applications.
 
 I enjoy engineering problems where there is **real data, real scale, and something measurable to improve**.
 
