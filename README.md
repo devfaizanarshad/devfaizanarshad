@@ -73,7 +73,7 @@ I enjoy engineering problems where there is **real data, real scale, and somethi
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/devfaizanarshad">
+  <a href="https://www.linkedin.com/in/">
     <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-151515?style=for-the-badge&logo=linkedin&logoColor=C3FF01" />
   </a>
 </p>
